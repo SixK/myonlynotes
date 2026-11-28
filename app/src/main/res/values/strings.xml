@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyOnlyNotes</string>
+
+    <!-- Écran principal -->
+    <string name="notes_title">Mes notes</string>
+    <string name="search_notes">Rechercher une note</string>
+    <string name="search_notes_hint">Rechercher un titre, un contenu…</string>
+    <string name="close_search">Fermer la recherche</string>
+    <string name="categories">Catégories</string>
+    <string name="manage_categories">Gérer les catégories</string>
+    <string name="more_actions">Plus d’actions</string>
+    <string name="export_markdown">Toutes les notes en Markdown (.md)</string>
+    <string name="export_json">Sauvegarde JSON (.json)</string>
+    <string name="export_zip">Archive ZIP (un fichier par note)</string>
+    <string name="export_success">Export terminé</string>
+    <string name="export_error">L’export a échoué</string>
+    <string name="import_backup">Importer une sauvegarde</string>
+    <string name="import_success">Import terminé</string>
+    <string name="import_error">L’import a échoué</string>
+    <string name="all_categories">Toutes</string>
+    <string name="uncategorized">Sans catégorie</string>
+    <string name="add_note">Nouvelle note</string>
+    <string name="empty_title">Aucune note pour le moment</string>
+    <string name="empty_body">Appuyez sur le bouton + pour écrire votre première note.</string>
+    <string name="empty_filter_title">Aucun résultat</string>
+    <string name="empty_filter_body">Modifiez la recherche ou choisissez une autre catégorie.</string>
+    <string name="untitled">Sans titre</string>
+
+    <!-- Éditeur -->
+    <string name="editor_new_title">Nouvelle note</string>
+    <string name="editor_edit_title">Modifier la note</string>
+    <string name="title_label">Titre</string>
+    <string name="title_hint">Titre de la note</string>
+    <string name="category_label">Catégorie</string>
+    <string name="category_hint">Saisir ou choisir une catégorie</string>
+    <string name="body_label">Contenu</string>
+    <string name="body_hint">Écrivez votre note…</string>
+    <string name="save_note">Enregistrer</string>
+    <string name="back">Retour</string>
+    <string name="empty_note_error">Ajoutez un titre ou du contenu avant d’enregistrer.</string>
+    <string name="note_saved">Note enregistrée</string>
+    <string name="save_error">Impossible d’enregistrer la note.</string>
+    <string name="discard_changes_title">Abandonner les modifications ?</string>
+    <string name="discard_changes_message">Le contenu saisi ne sera pas conservé.</string>
+    <string name="discard">Abandonner</string>
+    <string name="keep_editing">Continuer</string>
+    <string name="cancel">Annuler</string>
+
+    <!-- Détail d’une note -->
+    <string name="note_not_found">Cette note n’existe plus.</string>
+    <string name="note_not_found_message">Elle a peut-être été supprimée.</string>
+    <string name="no_content">Cette note est vide.</string>
+    <string name="edit">Modifier</string>
+    <string name="share_note">Partager la note</string>
+    <string name="delete">Supprimer</string>
+    <string name="delete_note_title">Supprimer la note ?</string>
+    <string name="delete_note_message">Cette action est définitive.</string>
+    <string name="note_deleted">Note supprimée</string>
+    <string name="created_on">Créée le %1$s</string>
+    <string name="updated_on">Modifiée le %1$s</string>
+    <string name="export_note_md">Enregistrer cette note en .md</string>
+    <string name="export_note_success">Note exportée</string>
+    <string name="open_link_error">Aucun navigateur ne peut ouvrir ce lien.</string>
+
+    <!-- Catégories -->
+    <string name="categories_empty_title">Aucune catégorie</string>
+    <string name="categories_empty_body">Créez une catégorie en classant une note. Les catégories apparaissent ici automatiquement.</string>
+    <string name="rename">Renommer</string>
+    <string name="rename_category_title">Renommer la catégorie</string>
+    <string name="category_name">Nom de la catégorie</string>
+    <string name="rename_action">Renommer</string>
+    <string name="category_renamed">Catégorie renommée</string>
+    <string name="delete_category_title">Supprimer la catégorie ?</string>
+    <string name="delete_category_message">Ses notes seront conservées et déplacées vers « Sans catégorie ».</string>
+    <string name="category_deleted">Catégorie supprimée</string>
+    <string name="uncategorized_notes">Notes sans catégorie</string>
+    <string name="uncategorized_hint">Elles restent accessibles dans « Toutes ».</string>
+
+    <!-- Liens -->
+    <string name="links_hint">Les liens http et https s’ouvrent dans votre navigateur.</string>
+
+    <plurals name="notes_count">
+        <item quantity="one">%1$d note</item>
+        <item quantity="other">%1$d notes</item>
+    </plurals>
+</resources>

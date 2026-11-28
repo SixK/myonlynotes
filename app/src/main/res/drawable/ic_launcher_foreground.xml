@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Feuille de note -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,27 L60,27 L75,42 L75,77 A4,4 0,0 1,71 81 L36,81 A4,4 0,0 1,32 77 L32,31 A4,4 0,0 1,36 27 Z" />
+    <!-- Coin plié -->
+    <path
+        android:fillColor="#C7CDF0"
+        android:pathData="M60,27 L60,42 L75,42 Z" />
+    <!-- Lignes de texte -->
+    <path
+        android:fillColor="#4F5D9B"
+        android:pathData="M41,49 L66,49 L66,52.5 L41,52.5 Z M41,58 L66,58 L66,61.5 L41,61.5 Z M41,67 L57,67 L57,70.5 L41,70.5 Z" />
+</vector>
